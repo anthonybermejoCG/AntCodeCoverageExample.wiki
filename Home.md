@@ -1,1 +1,12 @@
-Welcome to the AntCodeCoverageExample wiki!
+# Resources
+
+## JaCoCo
+
+Installation for Eclipse:
+http://www.eclemma.org/installation.html
+
+How to build Ant tasks using JaCoCo (including JUnit):
+http://www.eclemma.org/jacoco/trunk/doc/ant.html
+
+Concrete example of using code coverage in Ant:
+http://www.eclemma.org/jacoco/trunk/doc/examples/build/build.xml
